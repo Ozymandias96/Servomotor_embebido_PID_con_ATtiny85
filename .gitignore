@@ -1,0 +1,13 @@
+# Atmel Studio and AVR build outputs
+.vs/
+**/Debug/
+**/Release/
+*.atsuo
+*.o
+*.d
+*.elf
+*.hex
+*.eep
+*.map
+*.lss
+*.srec
